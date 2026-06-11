@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GAJULA PALLI SAI KIRAN</title>
+
+<style>
+  body{
+  background-color: rgb(255, 224, 235);
+ font-family: Arial;
+        }
+
+h1{
+  color: greenyellow;
+  text-align: right;
+        }
+p{
+  color: darkgreen;
+  font-size: 15px;
+        }
+p{
+ color: purple;
+ font-size: 22px;
+        }
+h2{
+            margin-left: 50px;
+        }
+ a:link{
+            color: goldenrod;}
+            a:link{
+            color: red;
+        }
+
+a:visited{
+            color: orangered;
+        }
+
+a:hover{
+            color: red;
+        }
+
+a:active{
+            color: green;
+        }
+        h3{
+    border: 15px dashed rgb(128, 0, 0);
+         </style>
+</head>
+
+<body>
+
+<h1>Main</h1>
+<h2>Sub</h2>
+<h3>Small</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+
+<p>Myself I am G. Sai Kiran from Andhra Pradesh, Anantapur, Kalyandurg.</p>
+
+<p>I am an employee in Stackly from Hyderabad.</p>
+
+<a href="https://in.search.yahoo.com/search?fr=mcafee&type=E211IN1357G0&p=project+links">
+    Project Links
+</a>
+
+<ul>
+    <li>I am an employee in Stackly.</li>
+</ul>
+
+<ol>
+    <li>Sai</li>
+    <li>Nanda</li>
+    <li>Mam</li>
+</ol>
+
+<p>My name is <mark>Gajulapalli Sai Kiran</mark>.</p>
+
+<p>H<sub>2</sub>O</p>
+
+<p>H<sub>2</sub>SO<sub>4</sub></p>
+
+<p>x<sup>2</sup></p>
+
+<!-- THIS IS COMMENT -->
+
+<table border="5">
+    <tr>
+        <th>Name</th>
+        <th>Branch</th>
+        <th>Age</th>
+        <th>City</th>
+    </tr>
+
+    <tr>
+        <td>Sai Kiran</td>
+        <td>CSE</td>
+        <td>19</td>
+        <td>Anantapur</td>
+    </tr>
+</table>
+
+</body>
+</html>
